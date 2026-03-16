@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Créer / Modifier Compte</h2>
+
+<input id="id" placeholder="ID"><br>
+<input id="code" placeholder="Code"><br>
+<input id="prenom" placeholder="Prénom"><br>
+<input id="nom" placeholder="Nom"><br>
+<input id="qr" placeholder="QR Code"><br>
+<input id="numero" placeholder="Numéro"><br>
+
+<label>Possède code ?</label>
+<input type="checkbox" id="hasCode"><br>
+
+<label>Possède numéro ?</label>
+<input type="checkbox" id="hasNumber"><br>
+
+<button onclick="createAccount()">Créer</button>
+<button onclick="updateAccount()">Modifier</button>
+
+<p id="msg"></p>
+
+<script src="app.js"></script>
+
+</body>
+</html>
